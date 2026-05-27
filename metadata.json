@@ -1,0 +1,6 @@
+{
+  "name": "DMM TEXTILES",
+  "description": "Premium modern luxury fashion and textile eCommerce website UI/UX redesign for DMM TEXTILES, featuring an immersive cinematic design and AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
